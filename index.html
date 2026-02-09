@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Eyes In The Woods</title>
+<style>
+body{margin:0;overflow:hidden;background:black;font-family:monospace}
+#ui{position:fixed;top:10px;left:10px;color:white;z-index:5}
+#controls{position:fixed;bottom:20px;left:20px;z-index:10}
+#controls button{width:60px;height:60px;font-size:24px;margin:5px;opacity:.7}
+</style>
+</head>
+<body>
+
+<div id="ui">
+Sanity: <span id="sanity">100</span> |
+Bùa: <span id="charms">0</span>/6
+</div>
+
+<div id="controls">
+<button id="up">⬆</button><br>
+<button id="left">⬅</button>
+<button id="down">⬇</button>
+<button id="right">➡</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
